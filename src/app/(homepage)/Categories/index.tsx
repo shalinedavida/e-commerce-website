@@ -12,6 +12,7 @@ const Categories= () => {
             <div className='flex items-center gap-4 ml-80'><ArrowLeft/><ArrowRight/></div>  
         </div>
         <div className='flex items-center gap-4 mt-7'>
+          
                 <div className=" ml-34 w-60 h-60 items-center flex justify-center bg-gray-100 relative overflow-hidden group mt-7">
                       <Image src="/categoryPhone.png" alt="iphone" width={150} height={100} />
                     </div>

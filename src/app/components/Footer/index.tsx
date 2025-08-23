@@ -1,4 +1,4 @@
-import {SendHorizontal } from "lucide-react";
+import {Facebook, Instagram, Linkedin, SendHorizontal, Twitter } from "lucide-react";
 import Image from "next/image";
 import React from "react";
 const Footer = () => {
@@ -45,8 +45,20 @@ const Footer = () => {
         <div className="py-4 flex flex-col gap-3">
           <h1 className="font-bold text-2xl">Download App</h1>
         <p className="text-gray-400">Save $3 with App New User Only</p>
-        <Image src="/QRcode.png" alt='QR code' width={198} height={84} />
-       <Image src="/icons.png" alt="Icons" width={168} height={24}/>
+        <div  className="flex items-center gap-4">
+        <Image src="/Qr Code.png" alt='QR code' width={180} height={70} />
+        <div className="py-4 flex flex-col gap-3"> 
+      <Image src="/google play store.png" alt="Icons" width={168} height={24}/>
+       <Image src="/download-appstore.png" alt="Icons" width={168} height={24}/>
+       </div>
+        </div>
+        <div className="flex items-center gap-4">
+        <Facebook />
+       <Twitter />
+       <Instagram />
+       <Linkedin />
+       </div>
+     
         </div>
       </div>
       <div className="border-t border-gray-800 text-gray-600 py-4 text-center texl-xl">&copy; Copyright Rimel 2022. All rights reserved</div>
